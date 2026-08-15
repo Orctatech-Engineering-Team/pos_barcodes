@@ -3,9 +3,9 @@ description: >-
   A pure Dart library for generating and printing barcodes on POS thermal
   printers. Supports EAN-13, Code 128, and QR Code with TSPL printer backend.
 version: 0.1.0
-homepage: https://github.com/bernard/pos_barcodes
-repository: https://github.com/bernard/pos_barcodes
-issue_tracker: https://github.com/bernard/pos_barcodes/issues
+homepage: https://github.com/Orctatech-Engineering-Team/pos_barcodes
+repository: https://github.com/Orctatech-Engineering-Team/pos_barcodes
+issue_tracker: https://github.com/Orctatech-Engineering-Team/pos_barcodes/issues
 
 environment:
   sdk: ^3.5.0
